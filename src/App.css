@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 70px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ========================= */
+/* MEJORAS VISUALES GLOBALES */
+/* ========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animación base */
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.banner,
+.page-header,
+.content-section,
+.about-card,
+.info-card,
+.tech-section {
+  animation: softFadeUp 0.8s ease forwards;
+}
+
+/* Cards premium */
+.about-card,
+.info-card,
+.tech-section,
+.habitos-categoria {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-card::before,
+.info-card::before,
+.tech-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.about-card:hover::before,
+.info-card:hover::before,
+.tech-section:hover::before {
+  opacity: 1;
+}
+
+/* Hover elegante */
+.about-card:hover,
+.info-card:hover,
+.tech-section:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Botones */
+button,
+a.button,
+.btn {
+  transition: all 0.3s ease;
+}
+
+button:hover,
+a.button:hover,
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Video */
+.video-placeholder {
+  transition: all 0.4s ease;
+}
+
+.video-placeholder:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Iconos flotantes */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.banner-icon,
+.page-header i {
+  animation: float 3s ease-in-out infinite;
+}
