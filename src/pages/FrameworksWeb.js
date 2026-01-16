@@ -266,10 +266,22 @@ function FrameworksWeb() {
 
         <section className="content-section multimedia-section">
   <h2>📹 Contenido Multimedia</h2>
-
   <div className="multimedia-grid">
+    
+    {/* YouTube 1 */}
     <div className="video-placeholder">
-      <h3>YouTube</h3>
+      <h3>YouTube 1</h3>
+      <div className="video-container">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube.com/embed/xs-PzoANybU"
+          title="YouTube video player"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        ></iframe>
+      </div>
       <p>
         <a
           href="https://youtu.be/xs-PzoANybU?si=mbjucG3QqlQF0fzB"
@@ -281,11 +293,22 @@ function FrameworksWeb() {
       </p>
     </div>
 
+    {/* Reel 1 */}
     <div className="video-placeholder">
       <h3>Reel 1</h3>
+      <div className="video-container">
+        <iframe
+          src="https://www.instagram.com/reel/DS1bbbMjYBCXAPQeey1bEoEwu9HgQqVrMdAEhg0/embed"
+          width="100%"
+          height="500"
+          frameBorder="0"
+          scrolling="no"
+          allowFullScreen
+        ></iframe>
+      </div>
       <p>
         <a
-          href="https://www.instagram.com/reel/DS1bbbMjYBCXAPQeey1bEoEwu9HgQqVrMdAEhg0/?igsh=MXcwOXE4YjBjaWpkaQ=="
+          href="https://www.instagram.com/reel/DS1bbbMjYBCXAPQeey1bEoEwu9HgQqVrMdAEhg0/"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -294,11 +317,22 @@ function FrameworksWeb() {
       </p>
     </div>
 
+    {/* Reel 2 */}
     <div className="video-placeholder">
       <h3>Reel 2</h3>
+      <div className="video-container">
+        <iframe
+          src="https://www.instagram.com/reel/DS1c1-SDckp3F4NffTzM43y03u-fNbSxbnJTu80/embed"
+          width="100%"
+          height="500"
+          frameBorder="0"
+          scrolling="no"
+          allowFullScreen
+        ></iframe>
+      </div>
       <p>
         <a
-          href="https://www.instagram.com/reel/DS1c1-SDckp3F4NffTzM43y03u-fNbSxbnJTu80/?igsh=eXJ6OHQ4dmMzOWs1"
+          href="https://www.instagram.com/reel/DS1c1-SDckp3F4NffTzM43y03u-fNbSxbnJTu80/"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -307,8 +341,27 @@ function FrameworksWeb() {
       </p>
     </div>
 
+    {/* TikTok 1 */}
     <div className="video-placeholder">
       <h3>TikTok 1</h3>
+      <div className="video-container">
+        <blockquote
+          className="tiktok-embed"
+          cite="https://www.tiktok.com/@usuario/video/ID1"
+          data-video-id="ID1"
+          style={{ maxWidth: '100%', minWidth: '325px' }}
+        >
+          <section>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://vt.tiktok.com/ZS58KP2ah/"
+            >
+              Ver en TikTok
+            </a>
+          </section>
+        </blockquote>
+      </div>
       <p>
         <a
           href="https://vt.tiktok.com/ZS58KP2ah/"
@@ -320,8 +373,27 @@ function FrameworksWeb() {
       </p>
     </div>
 
+    {/* TikTok 2 */}
     <div className="video-placeholder">
       <h3>TikTok 2</h3>
+      <div className="video-container">
+        <blockquote
+          className="tiktok-embed"
+          cite="https://www.tiktok.com/@usuario/video/ID2"
+          data-video-id="ID2"
+          style={{ maxWidth: '100%', minWidth: '325px' }}
+        >
+          <section>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://vt.tiktok.com/ZS58KQg7f/"
+            >
+              Ver en TikTok
+            </a>
+          </section>
+        </blockquote>
+      </div>
       <p>
         <a
           href="https://vt.tiktok.com/ZS58KQg7f/"
@@ -332,6 +404,7 @@ function FrameworksWeb() {
         </a>
       </p>
     </div>
+
   </div>
 </section>
       </div>

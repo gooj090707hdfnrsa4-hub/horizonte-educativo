@@ -222,55 +222,148 @@ function HabitosEstudio() {
 </section>
 
         <section className="content-section multimedia-section">
-          <h2>📹 Contenido Multimedia</h2>
+  <h2>📹 Contenido Multimedia</h2>
+  <div className="multimedia-grid">
+    
+    {/* YouTube 1 */}
+    <div className="video-placeholder">
+      <h3>YouTube 1</h3>
+      <div className="video-container">
+        <iframe
+          width="100%"
+          height="315"
+          src="https://www.youtube.com/embed/d2A5RssPJTo"
+          title="YouTube video player"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <p>
+        <a 
+          href="https://youtu.be/d2A5RssPJTo?si=TCsyFFvA3zaLLUxb" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          Ver video en YouTube
+        </a>
+      </p>
+    </div>
 
-          <div className="multimedia-grid">
-            <div className="video-placeholder">
-              <h3>YouTube 1</h3>
-              <p>
-                <a href="https://youtu.be/d2A5RssPJTo?si=TCsyFFvA3zaLLUxb" target="_blank" rel="noopener noreferrer">
-                  Ver video en YouTube
-                </a>
-              </p>
-            </div>
+    {/* Reel 1 */}
+    <div className="video-placeholder">
+      <h3>Reel 1</h3>
+      <div className="video-container">
+        <iframe
+          src="https://www.instagram.com/reel/DS5yTDfiWEFKSG16oDeTh8P8fev0TeH5GdLfwI0/embed"
+          width="100%"
+          height="500"
+          frameBorder="0"
+          scrolling="no"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <p>
+        <a 
+          href="https://www.instagram.com/reel/DS5yTDfiWEFKSG16oDeTh8P8fev0TeH5GdLfwI0/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          Ver Reel en Instagram
+        </a>
+      </p>
+    </div>
 
-            <div className="video-placeholder">
-              <h3>Reel 1</h3>
-              <p>
-                <a href="https://www.instagram.com/reel/DS5yTDfiWEFKSG16oDeTh8P8fev0TeH5GdLfwI0/?igsh=MW01NDBkZHBwd2hxbw==" target="_blank" rel="noopener noreferrer">
-                  Ver Reel en Instagram
-                </a>
-              </p>
-            </div>
+    {/* Reel 2 */}
+    <div className="video-placeholder">
+      <h3>Reel 2</h3>
+      <div className="video-container">
+        <iframe
+          src="https://www.instagram.com/reel/DS5ycfVCcU-e4rqblIzRmYpTXqgDWd1m3rmYCU0/embed"
+          width="100%"
+          height="500"
+          frameBorder="0"
+          scrolling="no"
+          allowFullScreen
+        ></iframe>
+      </div>
+      <p>
+        <a 
+          href="https://www.instagram.com/reel/DS5ycfVCcU-e4rqblIzRmYpTXqgDWd1m3rmYCU0/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          Ver Reel en Instagram
+        </a>
+      </p>
+    </div>
 
-            <div className="video-placeholder">
-              <h3>Reel 2</h3>
-              <p>
-                <a href="https://www.instagram.com/reel/DS5ycfVCcU-e4rqblIzRmYpTXqgDWd1m3rmYCU0/?igsh=NDg2d2xibGdudzBv" target="_blank" rel="noopener noreferrer">
-                  Ver Reel en Instagram
-                </a>
-              </p>
-            </div>
+    {/* TikTok 1 */}
+    <div className="video-placeholder">
+      <h3>TikTok 1</h3>
+      <div className="video-container">
+        <blockquote 
+          className="tiktok-embed" 
+          cite="https://www.tiktok.com/@usuario/video/ID1"
+          data-video-id="ID1"
+          style={{maxWidth: '100%', minWidth: '325px'}}
+        >
+          <section>
+            <a 
+              target="_blank" 
+              rel="noopener noreferrer"
+              href="https://vt.tiktok.com/ZS52mk6mB/"
+            >
+              Ver en TikTok
+            </a>
+          </section>
+        </blockquote>
+      </div>
+      <p>
+        <a 
+          href="https://vt.tiktok.com/ZS52mk6mB/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          Ver video en TikTok
+        </a>
+      </p>
+    </div>
 
-            <div className="video-placeholder">
-              <h3>TikTok 1</h3>
-              <p>
-                <a href="https://vt.tiktok.com/ZS52mk6mB/" target="_blank" rel="noopener noreferrer">
-                  Ver video en TikTok
-                </a>
-              </p>
-            </div>
+    {/* TikTok 2 */}
+    <div className="video-placeholder">
+      <h3>TikTok 2</h3>
+      <div className="video-container">
+        <blockquote 
+          className="tiktok-embed" 
+          cite="https://www.tiktok.com/@usuario/video/ID2"
+          data-video-id="ID2"
+          style={{maxWidth: '100%', minWidth: '325px'}}
+        >
+          <section>
+            <a 
+              target="_blank" 
+              rel="noopener noreferrer"
+              href="https://vt.tiktok.com/ZS52mrkb7/"
+            >
+              Ver en TikTok
+            </a>
+          </section>
+        </blockquote>
+      </div>
+      <p>
+        <a 
+          href="https://vt.tiktok.com/ZS52mrkb7/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          Ver video en TikTok
+        </a>
+      </p>
+    </div>
 
-            <div className="video-placeholder">
-              <h3>TikTok 2</h3>
-              <p>
-                <a href="https://vt.tiktok.com/ZS52mrkb7/" target="_blank" rel="noopener noreferrer">
-                  Ver video en TikTok
-                </a>
-              </p>
-            </div>
-          </div>
-        </section>
+  </div>
+</section>
       </div>
     </div>
   );
