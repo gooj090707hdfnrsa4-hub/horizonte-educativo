@@ -335,7 +335,7 @@ function MetodologiasAgiles() {
           width="100%"
           height="315"
           src="https://www.youtube.com/embed/d9tCEZZzezc"
-          title="YouTube video player"
+          title="Video de YouTube sobre Metodologías Ágiles"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
@@ -363,6 +363,7 @@ function MetodologiasAgiles() {
           frameBorder="0"
           scrolling="no"
           allowFullScreen
+          title="Instagram Reel 1 sobre Metodologías Ágiles"
         ></iframe>
       </div>
       <p>
@@ -387,6 +388,7 @@ function MetodologiasAgiles() {
           frameBorder="0"
           scrolling="no"
           allowFullScreen
+          title="Instagram Reel 2 sobre Metodologías Ágiles"
         ></iframe>
       </div>
       <p>
@@ -411,6 +413,7 @@ function MetodologiasAgiles() {
           frameBorder="0"
           scrolling="no"
           allowFullScreen
+          title="Instagram Reel 3 sobre Metodologías Ágiles"
         ></iframe>
       </div>
       <p>

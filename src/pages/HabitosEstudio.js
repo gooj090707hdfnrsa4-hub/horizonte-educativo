@@ -233,7 +233,7 @@ function HabitosEstudio() {
           width="100%"
           height="315"
           src="https://www.youtube.com/embed/d2A5RssPJTo"
-          title="YouTube video player"
+          title="Video de YouTube sobre Hábitos de Estudio"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
@@ -261,6 +261,7 @@ function HabitosEstudio() {
           frameBorder="0"
           scrolling="no"
           allowFullScreen
+          title="Instagram Reel 1 sobre Hábitos de Estudio"
         ></iframe>
       </div>
       <p>
@@ -285,6 +286,7 @@ function HabitosEstudio() {
           frameBorder="0"
           scrolling="no"
           allowFullScreen
+          title="Instagram Reel 2 sobre Hábitos de Estudio"
         ></iframe>
       </div>
       <p>
